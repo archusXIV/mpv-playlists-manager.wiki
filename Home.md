@@ -126,6 +126,8 @@ Edit your themes in `~/.config/mpm/themerc`:
 
 ## Applying themes
 
+Just press Ctrl+B then proceed or edit your mpmrc file
+
 ```bash
 # apply your prefered colorscheme...
 # !!! Change or add inside the below mainThemes array existing themes
