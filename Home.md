@@ -3,12 +3,7 @@
 Welcome to the mpm wiki! This tool helps you manage your mpv media playlists with advanced features and customization options.
 
 ## Table of Contents
-- [Installation](#installation)
-- [Dependencies](#dependencies)
-- [Usage](#usage)
-- [Configuration](#configuration)
-- [Features](#features)
-- [Themes](#themes)
+- [Installation](#installation) [Dependencies](#dependencies) [Usage](#usage) [Configuration](#configuration) [Features](#features) [Themes](#themes)
 
 ## Installation
 
