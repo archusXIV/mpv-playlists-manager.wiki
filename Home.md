@@ -12,14 +12,17 @@ Welcome to the mpm wiki! This tool helps you manage your mpv media playlists wit
 
 ## Installation
 
+Clone the repository
 ```bash
-# Clone the repository
 git clone https://github.com/username/mpv-playlists-manager.git
-
-# Make the script executable
-chmod +x mpv-playlists-manager/mpm
 ```
 
+Run the install.sh script or use the Makefile
+```bash
+sudo ./install.sh
+# or
+sudo make install && make config
+```
 ## Configuration
 
 The configuration file is located at `~/.config/mpm/mpmrc`. Key configuration options include:
@@ -77,7 +80,7 @@ Essential dependencies:
 - socat
 - a terminal text editor
 
-Optionals but recommended
+Optionals but recommended:
 - GNU parallel
 - fzf
 - mediainfo
