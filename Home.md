@@ -84,7 +84,7 @@ The configuration file is located at `~/.config/mpm/mpmrc`. Key configuration op
 
 ## Themes
 
-Available themes include (edit your themes in ~/.config/mpm/themerc):
+Edit your themes in `~/.config/mpm/themerc`:
 - default (your terminal set of colors)
 - dracula
 - embers
@@ -92,7 +92,7 @@ Available themes include (edit your themes in ~/.config/mpm/themerc):
 - gruvbox
 - jellybeans
 - monokai
-- and more...
+- [and more](https://github.com/archusXIV/mpv-playlists-manager/blob/main/doc/themerc)...
 
 ## Dependencies
 
