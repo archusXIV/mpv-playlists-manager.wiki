@@ -23,6 +23,29 @@ sudo ./install.sh
 # or
 sudo make install && make config
 ```
+## Usage
+
+Without any option, mpm uses its configuration but it can be launch otherwise.
+## # 
+```bash
+mpm -c|--config   # edit mpm config
+mpm -e|--edit <?> # edit a playlist from a list; or with an argument:
+                    mpm --edit <myPlaylistName> (no extension suffix).
+mpm -h|--help     # launches less /usr/local/share/doc/mpm/help
+mpm -l|--load <?> # launches the play/download function; or with an argument:
+                    mpm --load <myPlaylistName> (no extension suffix).
+mpm -f|--local    # load local files/folder(s)
+mpm -u|--upgrade  : whatever checking updates is enabled or not,
+                    you can upgrade mpm through this option now.
+mpm -v|--version  # prints mpm version
+```
+You may also use:
+```
+man mpm
+```
+
+For more detailed usage instructions, please see the [Usage guide](https://github.com/archusXIV/mpv-playlists-manager/blob/main/doc/help).
+
 ## Configuration
 
 The configuration file is located at `~/.config/mpm/mpmrc`. Key configuration options include:
@@ -88,26 +111,3 @@ Optionals but recommended:
 - xclip or wl-copy
 - wmctrl (for terminals that do not support xterm protocols)
 - ranger (default file manager)
-
-## Usage
-
-Without any option, mpm uses its configuration but it can be launch otherwise.
-## # 
-```bash
-mpm -c|--config   # edit mpm config
-mpm -e|--edit <?> # edit a playlist from a list; or with an argument:
-                    mpm --edit <myPlaylistName> (no extension suffix).
-mpm -h|--help     # launches less /usr/local/share/doc/mpm/help
-mpm -l|--load <?> # launches the play/download function; or with an argument:
-                    mpm --load <myPlaylistName> (no extension suffix).
-mpm -f|--local    # load local files/folder(s)
-mpm -u|--upgrade  : whatever checking updates is enabled or not,
-                    you can upgrade mpm through this option now.
-mpm -v|--version  # prints mpm version
-```
-You may also use:
-```
-man mpm
-```
-
-For more detailed usage instructions, please see the [Usage guide](https://github.com/archusXIV/mpv-playlists-manager/blob/main/doc/help).
