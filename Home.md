@@ -4,11 +4,11 @@ Welcome to the mpm wiki! This tool helps you manage your mpv media playlists wit
 
 ## Table of Contents
 - [Installation](#installation)
+- [Dependencies](#dependencies)
+- [Usage](#usage)
 - [Configuration](#configuration)
 - [Features](#features)
 - [Themes](#themes)
-- [Dependencies](#dependencies)
-- [Usage](#usage)
 
 ## Installation
 
@@ -23,6 +23,25 @@ sudo ./install.sh
 # or
 sudo make install && make config
 ```
+
+## Dependencies
+
+Essential dependencies:
+- mpv
+- yt-dlp
+- ffmpeg
+- socat
+- a terminal text editor
+
+Optionals but recommended:
+- GNU parallel
+- fzf
+- mediainfo
+- ytfzf
+- xclip or wl-copy
+- wmctrl (for terminals that do not support xterm protocols)
+- ranger (default file manager)
+
 ## Usage
 
 Without any option, mpm uses its configuration but it can be launch otherwise.
@@ -147,21 +166,3 @@ Same thing for the native mpv tui.
 nativeThemes=( default c64 dark embers gruvbox molokai nord seoul256 )
 native_tui_colors=default
 ```
-
-## Dependencies
-
-Essential dependencies:
-- mpv
-- yt-dlp
-- ffmpeg
-- socat
-- a terminal text editor
-
-Optionals but recommended:
-- GNU parallel
-- fzf
-- mediainfo
-- ytfzf
-- xclip or wl-copy
-- wmctrl (for terminals that do not support xterm protocols)
-- ranger (default file manager)
