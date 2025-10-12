@@ -48,6 +48,11 @@ For more detailed usage instructions, please see the [Usage guide](https://githu
 
 ## Configuration
 
+To launch mpm **faster**, in your ~/.{bashrc,zshrc} add:
+```bash
+source ~/.config/mpm/mpmrc
+source ~/.config/mpm/themerc
+```
 The configuration file is located at `~/.config/mpm/mpmrc`. Key configuration options include:
 
 ### Directory Structure
@@ -82,6 +87,31 @@ The configuration file is located at `~/.config/mpm/mpmrc`. Key configuration op
 - Video support through mpv
 - YouTube integration via yt-dlp
 
+### Using fzf
+- Two methods are offered here:
+  - If the **fzf** package is installed it will be used to search and copy audio/video urls from youtube,
+  and to queue up local files.
+  - In addition you can also use the **ytfzf** script (no longer maintained...)
+  if it is in your $PATH, options are available in the mpmrc file.
+
+- In your mpmrc file activate it.
+
+```
+use_fzf="yes"
+```
+
+### Audio conversion done faster with parallel
+- If installed, **parallel** will launch multiple ffmpeg instances to speed up audio conversion.
+- Just enable it in your mpmrc file
+
+```
+use_parallel="yes"
+```
+- If not installed then we'll use xargs -P (number of process) {} ffmpeg....which is also fast, otherwise ffmpeg treat files one by one. Make sure parallel_conversion is set to yes in your mpmrc file.
+```
+parallel_conversion="yes"
+```
+
 ## Themes
 
 Edit your themes in `~/.config/mpm/themerc`:
@@ -93,6 +123,28 @@ Edit your themes in `~/.config/mpm/themerc`:
 - jellybeans
 - monokai
 - [and more](https://github.com/archusXIV/mpv-playlists-manager/blob/main/doc/themerc)...
+
+## Applying themes
+
+```bash
+# apply your prefered colorscheme...
+# !!! Change or add inside the below mainThemes array existing themes
+# in ~/.config/mpm/themerc (_Theme function)!!!
+mainThemes=(
+    default blacksea dracula embers gotham
+    gruvbox jellybeans monokai pistachio
+    solarized TokyoNight vacuous zenburn
+)
+THEME=default
+```
+Same thing for the native mpv tui.
+
+```bash
+# !!! Change or add inside the below nativeThemes array existing themes
+# in ~/.config/mpm/themerc (_NativePlayerColors function)!!!
+nativeThemes=( default c64 dark embers gruvbox molokai nord seoul256 )
+native_tui_colors=default
+```
 
 ## Dependencies
 
