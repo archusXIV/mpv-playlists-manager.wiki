@@ -82,7 +82,7 @@ The configuration file is located at `~/.config/mpm/mpmrc`. Key configuration op
 - Video support through mpv
 - YouTube integration via yt-dlp
 
-## Themes
+## Themes (edit your themes in ~/.config/mpm/themerc)
 
 Available themes include:
 - default (your terminal set of colors)
