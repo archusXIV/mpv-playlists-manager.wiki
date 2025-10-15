@@ -114,17 +114,23 @@ The configuration file is located at `~/.config/mpm/mpmrc`. Key configuration op
 use_fzf="yes"
 ```
 
-### Audio conversion done faster with parallel
+### Using GNU parallel
 - If installed, **parallel** will launch multiple ffmpeg instances to speed up audio conversion.
 - Just enable it in your mpmrc file
 
-```
+```bash
 use_parallel="yes"
 ```
 - If not installed then we'll use xargs -P (number of process) {} ffmpeg....which is also fast, otherwise ffmpeg treat files one by one. Make sure parallel_conversion is set to yes in your mpmrc file.
-```
+```bash
 parallel_conversion="yes"
 ```
+- Now parallel can also be used to download temporary/collection playlists.
+- Just enable it in your mpmrc file
+```bash
+use_parallel_downloads="yes"
+```
+
 
 ## Themes
 
