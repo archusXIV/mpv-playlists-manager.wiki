@@ -130,7 +130,10 @@ parallel_conversion="yes"
 ```bash
 use_parallel_downloads="yes"
 ```
-
+- Finaly set where parallel creates its temporary directory and configs
+```bash
+export PARALLEL_HOME="/tmp/parallel"
+```
 
 ## Themes
 
