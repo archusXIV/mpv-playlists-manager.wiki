@@ -33,6 +33,7 @@ Optionals but recommended:
 - fzf
 - mediainfo
 - ytfzf
+- yt-dlp-ejs
 - xclip or wl-copy
 - wmctrl (for terminals that do not support xterm protocols)
 - ranger (default file manager)
